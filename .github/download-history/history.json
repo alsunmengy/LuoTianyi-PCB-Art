@@ -327,6 +327,14 @@
    "proj": 108,
    "gerber": 78,
    "other": 10
+  },
+  {
+   "t": "2026-12-27T10:08:28.748060Z",
+   "date": "2026-12-27",
+   "total": 196,
+   "proj": 108,
+   "gerber": 78,
+   "other": 10
   }
  ],
  "repo": "alsunmengy/LuoTianyi-PCB-Art"
